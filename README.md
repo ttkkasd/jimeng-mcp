@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server for Volcengine's Jimeng AI image generation service.
 
+<a href="https://glama.ai/mcp/servers/@ttkkasd/jimeng-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ttkkasd/jimeng-mcp/badge" alt="Jimeng Server MCP server" />
+</a>
+
 ## Features
 
 - Generate images using Volcengine's Jimeng AI service
